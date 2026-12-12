@@ -1,0 +1,25 @@
+# Compiled class files and build outputs
+out/
+bin/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Runtime persisted bank data
+data/
+*.db
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
